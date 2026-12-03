@@ -20,7 +20,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "vite": "^7.3.7",
+    "vite": "^8.4.0",
     "vite-plugin-dts": "^4.5.4"
   }
 }
