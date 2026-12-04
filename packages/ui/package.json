@@ -23,7 +23,7 @@
     "@imazen/crop-image-core": "workspace:*"
   },
   "devDependencies": {
-    "vite": "^7.3.7",
-    "vite-plugin-dts": "^4.5.4"
+    "vite": "^8.4.0",
+    "vite-plugin-dts": "^5.1.2"
   }
 }
